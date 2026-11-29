@@ -1,0 +1,9 @@
+a = [1, 2, 3, 2, 4, 1, 5]
+b = [ ]
+
+for i in a:
+ if i not in b:
+  b.append (i)
+
+print("Original List:", a)
+print("List after removing duplicates:", b)
